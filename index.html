@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Athon's Villas Beach</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="relative">
+
+<!-- Top Nav -->
+<header class="bg-black text-gray-300 text-xs md:text-sm">
+  <div class="max-w-7xl mx-auto px-4 py-1 flex justify-between items-center">
+    <div class="flex space-x-6">
+      <div class="flex space-x-1 items-center"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" ><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5h5.22L21 8m0 0v9a1 1 0 01-1 1H4a1 1 0 01-1-1v-9"></path></svg><a href="mailto:questions@athons.hotel" class="hover:text-orange">questions@athons.hotel</a></div>
+      <div class="flex space-x-1 items-center"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5v14a2 2 0 002 2h14"></path><path stroke-linecap="round" stroke-linejoin="round" d="M7 10h4l6 6"></path></svg><a href="tel:+79188208238" class="hover:text-orange">+7 (918) 820-82-38</a></div>
+    </div>
+    <div class="space-x-4">
+      <a href="#" class="hover:text-orange">Login</a> |
+      <a href="#" class="hover:text-orange">Sign Up</a>
+    </div>
+  </div>
+</header>
+
+<!-- Main Nav -->
+<nav class="bg-black text-gray-300 font-semibold text-xs md:text-sm shadow-glow-beige">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-4 py-3">
+    <div class="flex items-center space-x-8">
+      <a href="#" class="text-white text-lg font-serif font-bold">ATHONS</a>
+      <ul class="hidden md:flex space-x-6">
+        <li><a href="#" class="hover:text-orange">Home</a></li>
+        <li>
+          <div class="relative group">
+            <a href="#" class="hover:text-orange flex items-center space-x-1">Pages <svg class="w-3 h-3 inline-block" fill="currentColor" viewBox="0 0 20 20"><path d="M5.23 7.21a.75.75 0 011.06 0L10 10.94l3.71-3.73a.75.75 0 111.06 1.06l-4.24 4.25a.75.75 0 01-1.06 0L5.23 8.27a.75.75 0 010-1.06z"/></svg></a>
+            <ul class="absolute left-0 mt-1 w-40 bg-black border border-gray-700 rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-opacity z-20">
+              <li><a href="#" class="block px-3 py-2 hover:bg-orange-600">About</a></li>
+              <li><a href="#" class="block px-3 py-2 hover:bg-orange-600">Services</a></li>
+              <li><a href="#" class="block px-3 py-2 hover:bg-orange-600">Testimonials</a></li>
+            </ul>
+          </div>
+        </li>
+        <li><a href="#" class="hover:text-orange">Rooms</a></li>
+        <li><a href="#" class="text-orange font-bold">Reservation</a></li>
+        <li><a href="#" class="hover:text-orange">Blog</a></li>
+        <li><a href="#" class="hover:text-orange">Contact</a></li>
+      </ul>
+    </div>
+    <div class="flex items-center space-x-6">
+      <select class="bg-black text-gray-300 text-xs py-1 px-2 border border-gray-600 rounded-md focus:ring-2 focus:ring-orange ring-offset-1">
+        <option>USD</option>
+        <option>EUR</option>
+        <option>THB</option>
+      </select>
+      <button class="btn-orange rounded-md px-4 py-1 text-xs font-semibold hover:bg-orange-700">Book Now</button>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto mt-12 px-4 text-center relative">
+  <h1 class="text-3xl md:text-5xl font-semibold mb-2 leading-tight">
+    Experience a sunset beauty <br />
+    <span class="font-stylish text-4xl md:text-6xl">of <em>Nature in the bay</em></span>
+  </h1>
+  <p class="text-xs md:text-sm max-w-md mx-auto text-gray-300 mb-8">
+    Athon's Villas Beach offers you an environment of comfort, with equipped rooms, a swimming pool and breakfast included
+  </p>
+
+  <!-- Booking Form -->
+  <form class="max-w-3xl bg-white rounded-md shadow-lg mx-auto flex flex-wrap gap-3 py-4 px-6 justify-center items-center relative -mt-10 z-10">
+    <div>
+      <label class="block text-xs mb-1 font-semibold text-gray-700">Check In</label>
+      <input type="date" class="input-date" value="2023-09-26" min="2023-01-01" max="2025-12-31" />
+    </div>
+    <div>
+      <label class="block text-xs mb-1 font-semibold text-gray-700">Check Out</label>
+      <input type="date" class="input-date" value="2023-09-30" min="2023-01-01" max="2025-12-31" />
+    </div>
+    <div>
+      <label class="block text-xs mb-1 font-semibold text-gray-700">Rooms</label>
+      <select class="input-select">
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+      </select>
+    </div>
+    <div>
+      <label class="block text-xs mb-1 font-semibold text-gray-700">Guest</label>
+      <select class="input-select">
+        <option>2 Adult - 2 Children</option>
+        <option>1 Adult - 1 Child</option>
+        <option>3 Adult</option>
+      </select>
+    </div>
+    <button type="submit" class="btn-orange rounded-md px-4 py-2 font-semibold text-sm whitespace-nowrap">Check Availability</button>
+  </form>
+
+  <div class="mt-8 shadow-glow-beige rounded-md overflow-hidden max-w-4xl mx-auto">
+    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7bcbc8a2-7b96-4f13-968d-eb9d0e5b5f05.png" alt="Cozy and stylish hotel room indoors with large windows showing lush garden outside with warm lighting" class="w-full object-cover rounded-md" onerror="this.style.display='none';" />
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="max-w-7xl mx-auto mt-20 px-4 grid md:grid-cols-2 gap-12 items-center">
+  <div>
+    <p class="text-xs font-semibold text-orange mb-2 uppercase tracking-wider">Our History and Commitment</p>
+    <h2 class="text-2xl font-semibold mb-2">
+      About <em class="font-stylish">Athon's Villas Beach</em><br />in Hua Hin
+    </h2>
+    <p class="text-xs text-gray-400 max-w-sm">
+      From our beginnings as a dream of hospitality on the Thai coast to becoming a haven of elegance and hospitality, our mission has been simple: to make your time in Hua Hin special.
+      Our dedicated team works tirelessly to offer you comfort, first-class services and true hospitality.
+    </p>
+  </div>
+
+  <div class="images-overlap relative hidden md:block">
+    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/581a9409-5e01-4920-93e8-7fa7b1a59e2b.png" alt="Elegant hotel room living area with plush chairs, classic style" class="img1" />
+    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a71f2eb9-c73d-4736-9754-cfcec181773c.png" alt="Modern hotel room with vibrant blue decor and comfortable seating" class="img2" />
+    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/60820751-1c53-433d-b31f-04fc073c2b9f.png" alt="Rustic bedroom with stone walls and wooden windows showing natural sunlight" class="img3" />
+    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7036b5e5-1450-48d3-b2d2-d72c6663f5bb.png" alt="Bright cozy hotel room with white walls and natural light" class="img4" />
+  </div>
+</section>
+
+<!-- Nearby Activities Section -->
+<section class="bg-black mt-20 py-16 px-4">
+  <div class="max-w-7xl mx-auto">
+    <p class="text-xs font-semibold text-orange mb-2 uppercase tracking-wider max-w-md">Power Your Journey</p>
+    <h2 class="text-3xl font-semibold max-w-md mb-2">
+      Make your travel experience <em class="font-stylish">Wonderful</em>
+    </h2>
+    <p class="text-xs text-gray-400 mb-6 max-w-md">
+      Here we present six categories of nearby activities so you can make the most of your stay in Hua Hin.
+    </p>
+
+    <div class="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+      <div class="relative rounded-lg overflow-hidden shadow-glow-orange cursor-pointer group">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0d63abc9-4095-4242-9889-023f79126fbc.png" alt="Stone lodge inside Sam Roi Yot National Park with natural wood beams and window view" class="w-full h-48 object-cover transition-transform group-hover:scale-105" />
+        <div class="absolute top-2 left-2 bg-white text-gray-900 px-2 py-1 text-xs font-semibold rounded"> $240 <span class="text-xs font-normal text-gray-700">per adult</span></div>
+        <div class="p-4 bg-gradient-to-t from-black/80 to-transparent absolute bottom-0 left-0 right-0 text-white">
+          <h3 class="font-semibold text-sm mb-1">Excursion to Sam Roi Yot National Park</h3>
+          <p class="text-xs text-gray-300">Nature and Adventure</p>
+        </div>
+      </div>
+
+      <div class="relative rounded-lg overflow-hidden shadow-glow-orange cursor-pointer group">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7907ee91-98f5-4b0a-aee6-4926d3710584.png" alt="Interior of Vana Nava Water Jungle showing tropical themed decoration and cool design" class="w-full h-48 object-cover transition-transform group-hover:scale-105" />
+        <div class="absolute top-2 left-2 bg-white text-gray-900 px-2 py-1 text-xs font-semibold rounded"> $120 <span class="text-xs font-normal text-gray-700">per adult</span></div>
+        <div class="p-4 bg-gradient-to-t from-black/80 to-transparent absolute bottom-0 left-0 right-0 text-white">
+          <h3 class="font-semibold text-sm mb-1">Water Fun at Vana Nava Water Jungle</h3>
+          <p class="text-xs text-gray-300">Aquatic Fun</p>
+          <button class="text-xs py-1 px-2 border border-white rounded-md mt-1 hover:bg-white hover:text-black transition">Add joy to your trip</button>
+        </div>
+      </div>
+
+      <div class="relative rounded-lg overflow-hidden shadow-glow-orange cursor-pointer group">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/eda06102-2691-45ee-bd13-d1129500064e.png" alt="Cozy vineyard tasting room with rustic decorations and elegant wine displays" class="w-full h-48 object-cover transition-transform group-hover:scale-105" />
+        <div class="absolute top-2 left-2 bg-white text-gray-900 px-2 py-1 text-xs font-semibold rounded"> $75 <span class="text-xs font-normal text-gray-700">per adult</span></div>
+        <div class="p-4 bg-gradient-to-t from-black/80 to-transparent absolute bottom-0 left-0 right-0 text-white">
+          <h3 class="font-semibold text-sm mb-1">Visit to Local Vineyards and Wine Tasting</h3>
+          <p class="text-xs text-gray-300">Vineyards and Gastronomy</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section class="max-w-7xl mx-auto mt-20 px-4 grid md:grid-cols-2 gap-12 items-center">
+  <div>
+    <p class="text-xs font-semibold text-orange mb-2 uppercase tracking-wider">Services We Offer</p>
+    <h2 class="text-2xl font-semibold mb-4 max-w-sm">
+      We improve your comfort in <em class="font-stylish">Your stay</em>
+    </h2>
+  </div>
+  <div class="space-y-8 border-l border-gray-600 pl-6">
+    <div class="flex space-x-4 items-center border-b border-gray-600 pb-4">
+      <div class="icon-box">
+        <svg class="w-6 h-6 text-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </div>
+      <div>
+        <h4 class="font-semibold text-lg">Exclusive Pools</h4>
+        <p class="text-xs text-gray-400 max-w-xs">
+          Immerse yourself in the serenity of our outdoor pools, perfect for relaxing under the Thai sun.
+        </p>
+        <a href="#" class="text-orange text-xs font-semibold hover:underline mt-1 inline-block">Learn More</a>
+      </div>
+    </div>
+    <div class="flex space-x-4 items-center border-b border-gray-600 pb-4">
+      <div class="icon-box">
+        <svg class="w-6 h-6 text-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 12H9m6 4H9m4-8H9"/></svg>
+      </div>
+      <div>
+        <h4 class="font-semibold text-lg">Well-Equipped Gym</h4>
+        <p class="text-xs text-gray-400 max-w-xs">
+          Stay in shape during your stay in our fully equipped gym.
+        </p>
+        <a href="#" class="text-orange text-xs font-semibold hover:underline mt-1 inline-block">Learn More</a>
+      </div>
+    </div>
+    <div class="flex space-x-4 items-center">
+      <div class="icon-box">
+        <svg class="w-6 h-6 text-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 10h18M9 21V3"/></svg>
+      </div>
+      <div>
+        <h4 class="font-semibold text-lg">High Speed Wi-Fi Connection</h4>
+        <p class="text-xs text-gray-400 max-w-xs">
+          Stay connected at all times with our free Wi-Fi connection.
+        </p>
+        <a href="#" class="text-orange text-xs font-semibold hover:underline mt-1 inline-block">Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Rooms Section -->
+<section class="bg-black py-16 px-4 mt-20">
+  <div class="max-w-7xl mx-auto">
+    <p class="text-xs font-semibold text-orange mb-2 uppercase tracking-wider max-w-md">Your Luxury Retreat in Hua Hin</p>
+    <h2 class="text-3xl font-semibold max-w-md mb-6">
+      Explore our <em class="font-stylish">Rooms</em>
+    </h2>
+    <p class="text-xs text-gray-400 max-w-sm mb-12">
+      From rooms with sea views to cozy family retreats, we have the perfect option for you. Explore our rooms below:
+    </p>
+
+    <div class="grid md:grid-cols-4 gap-6 max-w-6xl mx-auto justify-center">
+      <article class="relative bg-gray-900 rounded-md overflow-hidden shadow-glow-orange group hover:shadow-lg cursor-pointer">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ac5f4187-f996-4de4-8693-d6c182375224.png" alt="Ocean View hotel room with elegant bed and blue decor details" class="w-full object-cover object-center h-40" />
+        <div class="absolute top-0 left-0 bg-orange-600 text-white text-xs px-1 rounded-br-md">8.7 Excellent</div>
+        <div class="p-4">
+          <h3 class="text-sm font-semibold">Ocean View Room</h3>
+          <p class="text-xs text-gray-400">73 m²  / 2 adults 2 children  / Seaview</p>
+          <button class="btn-orange rounded-md text-xs mt-4 px-3 py-1 hover:bg-orange-700">View Details</button>
+        </div>
+      </article>
+
+      <article class="relative bg-gray-900 rounded-md overflow-hidden shadow-glow-orange group hover:shadow-lg cursor-pointer">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/bc26d167-4b5d-4d6f-82ec-435060940509.png" alt="Hotel room with a private garden visible through large glass doors and green furniture" class="w-full object-cover object-center h-40" />
+        <div class="absolute top-0 left-0 bg-orange-600 text-white text-xs px-1 rounded-br-md">8.7 Excellent</div>
+        <div class="p-4">
+          <h3 class="text-sm font-semibold">Room with Private Garden</h3>
+          <p class="text-xs text-gray-400">73 m²  / 3 adults 0 children  / Seaview</p>
+          <button class="btn-orange rounded-md text-xs mt-4 px-3 py-1 hover:bg-orange-700">View Details</button>
+        </div>
+      </article>
+
+      <article class="relative bg-gray-900 rounded-md overflow-hidden shadow-glow-orange group hover:shadow-lg cursor-pointer">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4aefc298-d8bb-4628-b1a9-5d6336372e21.png" alt="Luxurious hotel suite bedroom with private pool view and upscale bed setup" class="w-full object-cover object-center h-40" />
+        <div class="absolute top-0 left-0 bg-orange-600 text-white text-xs px-1 rounded-br-md">8.7 Excellent</div>
+        <div class="p-4 relative">
+          <div class="price-badge text-xs font-bold">$1259 <span class="text-xs font-normal">/night</span></div>
+          <h3 class="text-sm font-semibold">Suite with Private Pool</h3>
+          <p class="text-xs text-gray-400">79 m²  / 3 adults 1 children  / Seaview</p>
+          <button class="btn-orange rounded-md text-xs mt-4 px-3 py-1 hover:bg-orange-700">View Details</button>
+        </div>
+      </article>
+
+      <article class="relative bg-gray-700 rounded-md overflow-hidden shadow-inner cursor-default opacity-40 pointer-events-none" title="Standard Room - Currently Unavailable">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c9fec40c-5c49-4334-ab3d-2dd9cdb376b2.png" alt="Standard hotel room visual representation, image dimmed to indicate non-availability" class="w-full object-cover object-center h-40 grayscale" />
+        <div class="p-4">
+          <h3 class="text-sm font-semibold">Standard Room</h3>
+          <p class="text-xs text-gray-400 line-through">73 m²  / 2 adults 2 children  / Seaview</p>
+          <button class="rounded-md text-xs mt-4 px-3 py-1 border border-gray-500 text-gray-500 cursor-not-allowed">View Details</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Culinary & Wellness Section -->
+<section class="max-w-7xl mx-auto py-16 px-4 grid md:grid-cols-2 gap-12 items-center">
+  <div>
+    <p class="text-xs font-semibold text-orange mb-2 uppercase tracking-wider max-w-sm">Gastronomy Features</p>
+    <h2 class="text-2xl font-semibold mb-4 max-w-md">
+      Delight yourself with <em class="font-stylish">Our Exquisite Culinary Offer</em>
+    </h2>
+    <p class="text-xs text-gray-400 max-w-sm mb-6">
+      At Athon's Villas Beach in Hua Hin, food is a fundamental experience. Our talented chefs have created a menu that combines the richness of Thai cuisine with high-quality international dishes. Discover our culinary features below.
+    </p>
+    <button class="btn-orange rounded-md px-4 py-2 text-xs font-semibold hover:bg-orange-700">Book your stay!</button>
+  </div>
+  <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/eb43df9a-3dd7-4f59-a142-abb999218d1f.png" alt="Scenic sunrise over mountain range with warm orange hue lighting the landscape" class="rounded-md shadow-glow-beige" />
+
+  <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9192a2ac-c186-4726-8592-3500e0118c12.png" alt="Aerial view of tropical coastal relaxation pool area with palm trees shadow on water" class="rounded-md shadow-glow-beige" />
+  <div>
+    <p class="text-xs font-semibold text-orange mb-2 uppercase tracking-wider max-w-sm">Spa & Wellness</p>
+    <h2 class="text-2xl font-semibold mb-4 max-w-md">
+      Renew Body and Mind in Our <em class="font-stylish">Relaxation Oasis</em>
+    </h2>
+    <p class="text-xs text-gray-400 max-w-sm mb-6">
+      Let us take care of you and help you find your inner balance in our spa and wellness center. At Athon's Villas Beach in Hua Hin, your well-being is our priority.
+    </p>
+    <button class="btn-orange rounded-md px-4 py-2 text-xs font-semibold hover:bg-orange-700">Book your stay!</button>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="text-center bg-black max-w-7xl mx-auto px-4 py-12 mt-20">
+  <p class="text-xs font-semibold text-orange mb-4 uppercase tracking-wider max-w-md mx-auto">Perfect location for a relaxing vacation.</p>
+  <p class="text-xs text-gray-400 max-w-md mx-auto mb-10">
+    Incredible experience on the beach<br/>
+    "Attentive and friendly staff", "Delicious food in the restaurant", "We will definitely return."
+  </p>
+  <div class="space-y-4 max-w-xs mx-auto">
+    <img class="rounded-full w-16 h-16 mx-auto" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ccdc3cf9-f6da-44a8-9d3a-3ea54d3bcdea.png" alt="Portrait of Roby Lincolin founder of Houseti" />
+    <p class="font-semibold text-sm text-gray-300">Roby Lincolin</p>
+    <p class="text-xs text-gray-500 mb-8">Founder Houseti</p>
+  </div>
+  <div class="bg-gray-900 inline-block px-6 py-3 rounded-md shadow-glow-orange">
+    <p class="text-xs font-semibold text-orange tracking-wide mb-1">1,900+ reviews on TripAdvisor, Certificate of Excellence</p>
+    <button class="btn-orange rounded-md px-4 py-1 text-xs font-semibold hover:bg-orange-700">See All Reviews</button>
+  </div>
+</section>
+
+<!-- News Section -->
+<section class="max-w-7xl mx-auto px-4 py-16 mt-20 text-left">
+  <p class="text-xs font-semibold text-orange mb-2 uppercase tracking-wider max-w-md">Discover Tips and Tricks for a Perfect Hua Hin Adventure</p>
+  <h2 class="text-3xl font-semibold max-w-md mb-6">News and <em class="font-stylish">Updates</em></h2>
+  <p class="text-xs text-gray-400 max-w-md mb-10">
+    Our Travel Tips section is here to provide you with valuable information and practical recommendations to make your stay at Athon's Villas Beach in Hua Hin unforgettable.
+  </p>
+
+  <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto justify-center">
+    <article class="rounded-md overflow-hidden cursor-pointer hover:shadow-lg shadow-glow-orange">
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/db9f63ca-ab08-42b0-93a9-d226307726eb.png" alt="Beautiful sandy beach view at sunrise with soft pastel sky and calm sea" class="w-full object-cover h-40" />
+      <div class="p-4">
+        <time class="block text-xs text-orange font-semibold uppercase tracking-wider mb-1">10 Oct, 2023</time>
+        <h3 class="font-semibold mb-1">How to Make the Most of Hua Hin Beach</h3>
+        <p class="text-xs text-gray-400 mb-2">Beach & Relaxation</p>
+        <button class="btn-orange rounded-md px-3 py-1 text-xs hover:bg-orange-700">Read more</button>
+      </div>
+    </article>
+
+    <article class="rounded-md overflow-hidden cursor-pointer hover:shadow-lg shadow-glow-orange">
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/079fc3c4-c96e-4ef2-9868-151dcf92eefc.png" alt="Outdoor adventure with birds flying over cliffs and turquoise sea" class="w-full object-cover h-40" />
+      <div class="p-4">
+        <time class="block text-xs text-orange font-semibold uppercase tracking-wider mb-1">6 Oct, 2023</time>
+        <h3 class="font-semibold mb-1">Outdoor Adventures in Hua Hin</h3>
+        <p class="text-xs text-gray-400 mb-2">Nature & Adventure</p>
+        <button class="btn-orange rounded-md px-3 py-1 text-xs hover:bg-orange-700">Read more</button>
+      </div>
+    </article>
+
+    <article class="rounded-md overflow-hidden cursor-pointer hover:shadow-lg shadow-glow-orange">
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3e5feeeb-93d6-409f-a338-7775eaff5fb4.png" alt="Delicious Thai dishes arranged on rustic wooden table ready to eat" class="w-full object-cover h-40" />
+      <div class="p-4">
+        <time class="block text-xs text-orange font-semibold uppercase tracking-wider mb-1">4 Oct, 2023</time>
+        <h3 class="font-semibold mb-1">Thai Gastronomy: Dishes You Must Try</h3>
+        <p class="text-xs text-gray-400 mb-2">Food & Drink</p>
+        <button class="btn-orange rounded-md px-3 py-1 text-xs hover:bg-orange-700">Read more</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-black border-t border-gray-900 text-gray-400 text-xs py-12 px-8">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-6">
+    <div class="col-span-1">
+      <div class="w-16 h-8 bg-gray-700 mr-2 mb-6"></div> <!-- Placeholder for Footer Logo -->
+    </div>
+    <nav class="col-span-1 space-y-2">
+      <h4 class="font-semibold mb-2 text-gray-300">Follow</h4>
+      <a href="#" class="block hover:text-orange">Home</a>
+      <a href="#" class="block hover:text-orange">About Us</a>
+      <a href="#" class="block hover:text-orange">Contact Us</a>
+      <a href="#" class="block hover:text-orange">Experience</a>
+      <a href="#" class="block hover:text-orange">Checkout</a>
+    </nav>
+    <div class="col-span-1 space-y-1">
+      <h4 class="font-semibold mb-2 text-gray-300">Help</h4>
+      <address class="not-italic text-gray-400 text-xs">
+        H12099 Hua Hin Beach<br />
+        Hua Hin City BC 7TN 3P7,<br />
+        Thailand
+      </address>
+      <p class="mt-3 text-xs">
+        +451 - 951 127 855<br />
+        <a href="mailto:questions@athons.hotel" class="text-orange hover:underline">questions@athons.hotel</a>
+      </p>
+    </div>
+    <div class="col-span-1">
+      <h4 class="font-semibold mb-2 text-gray-300">Newsletter</h4>
+      <form class="space-y-2 text-xs text-gray-100 max-w-xs">
+        <input type="email" placeholder="Sign up our newsletter..." class="w-full px-3 py-2 rounded-md text-black text-sm" required />
+        <div class="flex items-center space-x-2">
+          <input id="newsletterAgree" type="checkbox" class="accent-orange" required />
+          <label for="newsletterAgree" class="text-gray-400 select-none text-xs">I agree to subscribe to the newsletter</label>
+        </div>
+        <button type="submit" class="btn-orange w-full text-sm font-semibold hover:bg-orange-700 rounded-md py-2">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto mt-10 border-t border-gray-900 pt-4 text-center text-xs text-gray-500">
+    © 2025 Hotel & Resort Booking — Designed by Th3s
+  </div>
+</footer>
+
+<!-- Scroll To Top Button -->
+<button id="scrollTopBtn" aria-label="Scroll to top" title="Scroll to top">▲</button>
+
+<script src="script.js"></script>
+</body>
+</html>

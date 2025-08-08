@@ -1,0 +1,130 @@
+body {
+  font-family: 'Georgia', serif;
+  background: #1a1a1a;
+  color: #f7f7f7;
+}
+.font-stylish {
+  font-style: italic;
+}
+.text-orange {
+  color: #d97706;
+}
+.btn-orange {
+  background: #d97706;
+  color: white;
+}
+.btn-orange:hover {
+  background: #b15902;
+}
+nav a.active,
+nav a:hover {
+  color: #d97706;
+}
+.input-select, .input-date {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-color: white;
+  color: black;
+}
+
+
+.input-select, .input-date {
+  border-radius: 0.25rem;
+  border: 1px solid #ccc;
+  font-size: 0.75rem;
+  min-width: 5.5rem;
+}
+/* hide default arrow in select for most browsers */
+select::-ms-expand {
+  display: none;
+}
+select {
+  background-image: url('data:image/svg+xml;charset=US-ASCII,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6"><path fill="%23333" d="M0 0l5 6 5-6z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 0.4rem center;
+  background-size: 10px 6px;
+  padding-right: 1.5rem;
+}
+/* Shadows used for container glows */
+.shadow-glow-beige {
+  box-shadow: 0 0 20px 8px rgba(216, 164, 107, 0.6);
+}
+.shadow-glow-orange {
+  box-shadow: 0 0 80px 20px rgba(216, 122, 30, 0.8);
+}
+/* Small square icons wrapper */
+.icon-box {
+  background-color: #2c2c2c;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  width: 4rem;
+  height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Custom scroll to top button */
+#scrollTopBtn {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background: #d97706;
+  border-radius: 50%;
+  padding: 0.75rem;
+  cursor: pointer;
+  display: none;
+  z-index: 100;
+  box-shadow: 0 0 10px #d97706;
+}
+#scrollTopBtn:hover {
+  background: #b15902;
+}
+/* Subtle vertical lines in services about */
+.service-divider {
+  border-left: 1px solid #5a5a5a;
+  margin-left: 1rem;
+  padding-left: 1rem;
+}
+/* Overlay label for price */
+.price-badge {
+  background: rgba(255 255 255 / 0.9);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #000;
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.15rem;
+  position: absolute;
+  top: 0.4rem;
+  right: 0.4rem;
+}
+
+/* Responsive detail fade images group */
+.images-overlap {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+}
+.images-overlap img {
+  border-radius: 0.5rem;
+  box-shadow: 0 0 20px 1px rgba(0,0,0,0.8);
+  position: relative;
+}
+.img1 { width: 40%; position: absolute; top: 15%; left: 3%; z-index: 10; }
+.img2 { width: 36%; position: absolute; top: 1%; left: 35%; z-index: 20; }
+.img3 { width: 42%; position: absolute; top: 50%; left: 27%; z-index: 15; }
+.img4 { width: 38%; position: absolute; top: 0; left: 75%; z-index: 5; }
+@media (max-width: 768px) {
+  .images-overlap {
+    position: static;
+    max-width: none;
+    margin: 1rem 0;
+  }
+  .images-overlap img {
+    position: static !important;
+    width: 90% !important;
+    display: block;
+    margin: 0.5rem auto;
+  }
+}
